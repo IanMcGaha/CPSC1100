@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Lab10Tester
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment1.text=\r\n\ \ Place\ the\ following\ enum\ type\ into\ Your\ CarSimulator\ class\ \r\nYou\ can\ see\ how\ this\r\n\ \ was\ done\ for\ you\ in\ the\ TaxReturn.java\ file\ For\ it's\ enum\ \r\ntype.\r\n\ \ //\ enum\ for\ Task03\ public\ static\ enum\ GearShift\ {\ P,\ N,\ D,\ \r\nONE,\ TWO,\ THREE,\ R\ };\r\n
+numComments=2

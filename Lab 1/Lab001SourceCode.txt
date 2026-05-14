@@ -1,0 +1,51 @@
+//Ian McGaha
+//SLY991
+import javax.swing.JOptionPane;
+public class HelloPrinter
+{
+    public static void main(String[] args) {//begin main
+        //the following line of code prints a message to the screen
+        System.out.println("Task 1: 'Hello World' Program");
+        System.out.println("Hello, I was the one who lost the guessing game");
+        System.out.println("");
+        
+        //Following Code Prints Out Addition
+        System.out.println("Task 2: A Sum of Numbers");
+        System.out.print("1+27+5=");
+        System.out.println(1+27+15);
+        System.out.println("");
+        
+        //Following Code Prints out Multiplication
+        System.out.println("Task 3: A Product of Numbers");
+        System.out.print("35*70=");
+        System.out.println( 35*70);
+        System.out.println("");
+        
+        //Following Code Prints Out Big Name
+        System.out.println("Task 4: Big Name");
+        System.out.println("*******   *       *");
+        System.out.println("   *      **     **");
+        System.out.println("   *      * *   * *");
+        System.out.println("   *      *  * *  *   ");
+        System.out.println("*******   *   *   *");
+        System.out.println("");
+
+        //Following Code Prints Out Sales Tax Rates
+        System.out.println("Task 5: Sales Tax");
+        System.out.println("Sales Tax Rates");
+        System.out.println("------------------");
+        System.out.println("Vermont:       4%");
+        System.out.println("Ohio:          5%");
+        System.out.println("Kentucky:      3%");
+        System.out.println("Tennessee:     0%");
+        System.out.println("Californa:     8%");
+        System.out.println("");
+        
+        //Following Code Prints Out Hello name
+        System.out.println("Task 6: User Input");
+        String name= JOptionPane.showInputDialog("What is your name?");
+        System.out.println("Hello,"+name+"!");
+        System.out.println("");
+    } //end main
+}
+ 

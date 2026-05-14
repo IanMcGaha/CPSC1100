@@ -1,0 +1,33 @@
+Task 1
+-------
+The width of the paper in millimeters is: 208.28
+The width of the paper in inches is: 8.20
+The height of the paper in millimeters is: 134.62
+The height of the paper in inches is: 5.30
+
+Task 2
+-------
+Please enter two integers with a space in between them: 42 97
+The sum of the integers is:                          139
+The difference of the integers is:                   -55
+The product of the integers is:                     4074
+The average of the integers is:                    69.50
+The distance of the integers is:                      55
+The maximum of the integers is:                       97
+The minimum of the integers is:                       42
+
+Task 3
+-------
+Please enter how many gallons of gas you have: 25
+Please enter how many miles you get per gallon of gas: 26.35
+Please enter how much a gallon of gas costs: 2.13
+The cost per 100 miles is:                8.08 dollars
+The distance till empty is:             658.75 miles
+
+Task 4
+-------
+Please enter frequency: 16.7
+Please enter Cmin: 14
+Please enter Cmax: 365
+The Fmin is:          7.39
+The Fmax is:         37.74

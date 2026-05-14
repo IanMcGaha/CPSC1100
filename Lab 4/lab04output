@@ -1,0 +1,53 @@
+Testing the 1st constructor
+----------------------------
+Current/Total HP = 100/100
+Expected 100/100
+Piece name = No name
+Expected = No name
+Piece type = Human
+Expected = Human
+X,Y position = (7,8)
+Expected (7,8)
+Attack Power = 25
+Expected = 25
+Defense Power = 20
+Expected = 20
+Current/Total Special Power = 50/50
+Expected 50/50
+
+Testing the 2nd constructor
+----------------------------
+Current/Total HP = 100/100
+Expected 100/100
+Piece name = No Name
+Expected = No name
+Piece type = Human
+Expected = Human
+X,Y position = (7,8)
+Expected (7,8)
+Attack Power = 25
+Expected = 25
+Defense Power = 20
+Expected = 20
+Current/Total Special Power = 50/50
+Expected 50/50
+Testing the Move methods
+----------------------------
+Original X,Y position = (7,8)
+
+y after moving up = 9
+Expected = 9
+y after moving down = 7
+Expected = 7
+x after moving left = 6
+Expected = 6
+x after moving right = 8
+Expected = 8
+X,Y position = (7,8)
+Testing the deduction and addition methods
+----------------------------
+Beginning current health = 100
+New health after adding 10 hp = 110
+Expected value is 110
+New health after deducting 10 hp = 90
+Expected value is 90

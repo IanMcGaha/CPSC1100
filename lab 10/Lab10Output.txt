@@ -1,0 +1,76 @@
+Task 1
+-------
+Income tax is $8900.0
+Expected income tax is $8900.0
+
+Income tax is $3050.0
+Expected income tax is $3050.0
+
+Income tax is $700.0
+Expected income tax is $700.0
+
+Income tax is $11550.0
+Expected income tax is $11550.0
+
+Income tax is $4000.0
+Expected income tax is $4000.0
+
+Income tax is $1500.0
+Expected income tax is $1500.0
+
+Task 2
+-------
+Please enter PIN: 1234
+Your PIN is correct
+
+Please enter PIN: 123
+Your PIN is incorrect
+Please enter PIN again: 1234
+Your PIN is correct
+
+Please enter PIN: 123
+Your PIN is incorrect
+Please enter PIN again: 123
+Your PIN is incorrect
+Please enter PIN again: 1234
+Your PIN is correct
+
+Please enter PIN: 123
+Your PIN is incorrect
+Please enter PIN again: 123
+Your PIN is incorrect
+Please enter PIN again: 123
+Your bank card is blocked
+
+Task 3
+-------
+The doors that are open are: both doors closed
+expected doors open: both doors closed
+
+The doors that are open are: both doors closed
+expected doors open: both doors closed
+
+The doors that are open are: both doors closed
+expected doors open: both doors closed
+
+The doors that are open are: both doors open
+expected doors open: both doors open
+
+The doors that are open are: left door open
+expected doors open: left door open
+
+The doors that are open are: right door open
+expected doors open: right door open
+
+The doors that are open are: right door open
+expected doors open: right door open
+
+The doors that are open are: left door open
+expected doors open: left door open
+
+The doors that are open are: both doors closed
+expected doors open: both doors closed
+
+The doors that are open are: both doors open
+expected doors open: both doors open
+

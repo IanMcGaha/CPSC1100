@@ -1,0 +1,95 @@
+The int type variable int_num = 123
+The byte type variable byte_num = 127
+The short type variable short_num = 128
+The long type variable long_num = 129
+The double type variable double_num = 129.0
+The float type variable float_num = 1.0
+The char type variable char_letter = a
+The boolean type variable boolean_val = false
+
+new values:
+The new int type variable int_num = 50
+The new byte type variable byte_num = -128
+The new short type variable short_num = -300
+The new long type variable long_num = 120200202
+The new double type variable double_num = 1212121.0
+The new float type variable float_num = 123.0
+The new char type variable char_letter = b
+The new boolean type variable boolean_val = true
+
+Constants:
+The constant int type variable int_num2 = 50
+The constant byte type variable byte_num2 = 51
+The constant short type variable short_num2 = 52
+The constant long type variable long_num2 = 53
+The constant double type variable double_num2 = 54.0
+The constant float type variable float_num2 = 55.0
+The constant char type variable char_letter2 = d
+The constant boolean type variable boolean_val2 = false
+When you try to assign a value to a constant, you receive an error.
+
+Step 2
+-------
+(a + b)/ c = 1
+a + b / c = 3
+a++ = 4
+a-- = 3
+a + 1 = 31
+d % c = 2
+d / c = 3
+d % b = 1
+d / b = 4
+d + a / d + b = 1704
+(d + a) / (d + b) = 0
+Math.sqrt(b) = 2.0
+Math.pow(a, b) = 81.0
+Math.abs(-a) = 3
+Math.max(a, b) = 4
+
+Step 3
+-------
+Please enter two integers with a space in between them: 3 4 
+x = 3
+y = 4
+The smaller value of the two integers is 3
+
+Step 4
+-------
+If you convert the quotient of two double types to a integer type, you will lose the decimal precision.
+In order to ensure maximum precision, the result of dividing two double data types should also be a double data type.
+Number of Filled Jars: 7.333333333333333
+
+Step 5
+-------
+3.5 yards = 10.5 feet
+3.5 yards = 126.0 inches
+
+Step 6
+-------
+X after adding 1 to it is 11
+Y after adding 1 to it is -2
+
+Step 7
+-------
+Please enter periodic payment amount: 10000
+Please enter interest rate in decimal form (ex: 0.08): 0.08
+Please enter number of years: 20
+The present value of annuity is 106035.99200045236
+
+Step 8
+-------
+the flawed average age: 36.0
+This output is incorrect because the data types of the variables are integers
+I am going to fix this problem by making them type double.
+the correct average age: 36.75
+
+Step 9
+-------
+The incorrect percentage is: 869%
+To get correct percentage, we need to put probability/100 and change the data type for percentage to double
+We also need to use Math.round to round off the percentage
+The correct percentage is: 9%
+
+Step 10
+-------
+The output string is Tempus fugit

@@ -1,0 +1,27 @@
+Task 1 
+------ 
+The Fibonacci sequence is as follows: 1, 1, 2, 3, 5, 8, 13, 21 
+Enter the nth Fibonacci number: 8
+The number at the 8th term is 21
+Task 2 
+------ 
+61 19 74 4 46 19 16 3 58 89 100 70 16 24 10 73 8 3 20 42 
+The largest number in the array is 100
+
+The smallest number in the array is 3
+
+85 20 50 93 47 56 64 24 37 48 
+93 94 62 36 41 72 81 10 75 40 
+15 94 59 66 39 50 7 88 96 33 
+33 89 7 73 34 78 49 1 98 53 
+5 45 55 80 71 1 88 7 40 37 
+95 49 2 44 96 57 65 59 38 9 
+80 86 60 68 29 66 76 5 55 13 
+27 8 78 35 64 85 2 38 72 88 
+85 54 8 12 60 40 63 36 13 68 
+34 80 82 33 13 28 14 76 72 8 
+
+The largest number in the array is 98
+
+The smallest number in the array is 1
+

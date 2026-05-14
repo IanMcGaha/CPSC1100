@@ -1,0 +1,28 @@
+Task 1: 'Hello World' Program
+Hello, I was the one who lost the guessing game
+
+Task 2: A Sum of Numbers
+1+27+5=43
+
+Task 3: A Product of Numbers
+35*70=2450
+
+Task 4: Big Name
+*******   *       *
+   *      **     **
+   *      * *   * *
+   *      *  * *  *   
+*******   *   *   *
+
+Task 5: Sales Tax
+Sales Tax Rates
+------------------
+Vermont:       4%
+Ohio:          5%
+Kentucky:      3%
+Tennessee:     0%
+Californa:     8%
+
+Task 6: User Input
+Hello,Ian!
+

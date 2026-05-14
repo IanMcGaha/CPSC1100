@@ -1,0 +1,88 @@
+2550
+expected: 2550
+338350
+expected: 338350
+2^0= 1
+2^1= 2
+2^2= 4
+2^3= 8
+2^4= 16
+2^5= 32
+2^6= 64
+2^7= 128
+2^8= 256
+2^9= 512
+2^10= 1024
+2^11= 2048
+2^12= 4096
+2^13= 8192
+2^14= 16384
+2^15= 32768
+2^16= 65536
+2^17= 131072
+2^18= 262144
+2^19= 524288
+2^20= 1048576
+25
+expected: 25
+Let's find small and large numbers! 
+Enter two integers! 1 5
+The largest integer is 5
+The smallest integer is 1
+Enter 'Q' if you would like to exit 
+Enter 'Y' if you would like to continue 
+Y
+Enter two integers! 20 25
+The largest integer is 25
+The smallest integer is 20
+Enter 'Q' if you would like to exit 
+Enter 'Y' if you would like to continue 
+Q
+Let's count odd and even numbers! 
+enter an integer! 
+1
+The number of even numbers entered is: 0
+The number of odd numbers entered is: 1
+Enter 'Q' if you would like to exit 
+Enter 'Y' if you would like to continue 
+Y
+enter an integer! 
+2
+The number of even numbers entered is: 1
+The number of odd numbers entered is: 1
+Enter 'Q' if you would like to exit 
+Enter 'Y' if you would like to continue 
+Y
+enter an integer! 
+4
+The number of even numbers entered is: 2
+The number of odd numbers entered is: 1
+Enter 'Q' if you would like to exit 
+Enter 'Y' if you would like to continue 
+Y
+enter an integer! 
+7
+The number of even numbers entered is: 2
+The number of odd numbers entered is: 2
+Enter 'Q' if you would like to exit 
+Enter 'Y' if you would like to continue 
+Q
+Let's get cumulative totals! 
+enter 4 integers! 
+1 2 3 4 
+Cumulative total is 1 3 6 10
+Enter 'Q' if you would like to exit 
+Enter 'Y' if you would like to continue 
+Y
+enter 4 integers! 
+7 8 9 10
+Cumulative total is 7 15 24 34
+Enter 'Q' if you would like to exit 
+Enter 'Y' if you would like to continue 
+Q
+My Name Is Ian McGaha
+please give a string: 
+My Name Is Ian McGaha
+The uppercase characters are M N I I M G 
+The uppercase characters are y a m e s a n c a h a 
+My_N_m___s___n_McG_h_

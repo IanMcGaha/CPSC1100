@@ -1,0 +1,47 @@
+House Calculations begin now:
+House height - 25.5ft
+House width  - 65.2ft
+House depth - 75.75ft
+
+Window Calculations:
+--------------------
+number of windows - 19
+height - 1.2ft
+width  - 0.75ft
+
+Door Calculations:
+--------------------
+number of doors - 5
+height - 1.75ft
+width  - 0.95ft
+
+Surface area calculations (in ft squared): 
+--------------------------
+The roof and floor will each have a surface area of - 4938.900000000001
+The sidewalls will each have a surface area of - 1931.625
+The front and back walls will each have a surface area of - 1662.6000000000001
+
+This is Ian's house. It is exciting.
+The total surface area ignoring windows and doors = 17066.25ft^2
+
+Total surface area - window area = 17049.15ft^2
+
+This is Ian's house. It is small.
+The total surface area - window area - door area = 17040.8375ft^2
+
+Rectangle x location: 7.0
+Rectangle y location: 13.0
+Rectangle width: 5.0
+Rectangle height: 10.0
+
+After gowing the rectangle: 
+Rectangle x location: 5.0
+Rectangle y location: 9.0
+Rectangle width: 9.0
+Rectangle height: 18.0
+
+Rectangle location after Translate: 
+Rectangle x location: 7.0
+Rectangle y location: 13.0
+Rectangle width: 9.0
+Rectangle height: 18.0

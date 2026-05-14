@@ -1,0 +1,136 @@
+Task 1
+________
+x: 2
+Expected value: 2
+When x is positive: 1
+Expected value: 1
+
+x: 0
+Expected value: 0
+When x is 0: 0
+Expected value: 0
+
+x: -20
+Expected value: -20
+When x is negative: -1
+Expected value: -1
+
+Task 2
+________
+y: 0.5
+Expected value: 0.5
+When y is positive and smaller than 1: 
+postive and small
+Expected print statement: positive and small
+
+y: -1000001.0
+Expected value: -1000001.0
+When y is negative and larger than 1000000: 
+negative and large
+Expected print statement: negative and large
+
+y: 0.0
+Expected value: 0.0
+When y is 0: 
+zero and small
+Expected print statement: zero and small 
+
+Task 3
+________
+The z value is: 2
+expected z value is 2
+the amount of digits in 2: 1 digit
+expected number of digits is 1
+
+The z value is: 20
+expected z value is 20
+the amount of digits in 20: 2 digits
+expected number of digits is 2
+
+The z value is: 200
+expected z value is 200
+the amount of digits in 200: 3 digits
+expected number of digits is 3
+
+The z value is: 2000
+expected z value is 2000
+the amount of digits in 2000: 4 digits
+expected number of digits is 4
+
+The z value is: 20000
+expected z value is 20000
+the amount of digits in 20000: 5 digits
+expected number of digits is 5
+
+The z value is: 200000
+expected z value is 200000
+the amount of digits in 200000: 6 digits
+expected number of digits is 6
+
+The z value is: 2000000
+expected z value is 2000000
+the amount of digits in 2000000: 7 digits
+expected number of digits is 7
+
+The z value is: -2000000
+expected z value is -2000000
+the amount of digits in -2000000: 7 digits
+expected number of digits is 7
+
+The z value is: -200000
+expected z value is -200000
+the amount of digits in -200000: 6 digits
+expected number of digits is 6
+
+The z value is: -20000
+expected z value is -20000
+the amount of digits in -20000: 5 digits
+expected number of digits is 5
+
+The z value is: -2000
+expected z value is -2000
+the amount of digits in -2000: 4 digits
+expected number of digits is 4
+
+The z value is: -200
+expected z value is -200
+the amount of digits in -200: 3 digits
+expected number of digits is 3
+
+The z value is: -20
+expected z value is -20
+the amount of digits in -20: 2 digits
+expected number of digits is 2
+
+The z value is: -2
+expected z value is -2
+the amount of digits in -2: 1 digit
+expected number of digits is 1
+
+Task 4
+________
+12.0
+Expected: 12.0
+The temperature = 25.0
+expected temp: 25.0
+
+14.0
+Expected: 14.0
+The temperature = 150.0
+expected temp: 150.0
+
+18.0
+Expected: 18.0
+The temperature = 1150.0
+expected temp: 1150.0
+
+11.0
+Expected: 11.0
+temperature is: ERROR: Vm TOO LOW
+expected temp: ERROR: Vm TOO LOW
+
+19.0
+Expected: 19.0
+temperature is: ERROR: Vm TOO HIGH
+expected temp: ERROR: Vm TOO HIGH
+

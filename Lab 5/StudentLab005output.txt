@@ -1,0 +1,22 @@
+The student's name is Ian
+Expected value = Ian 
+The student's total score is 0.0
+Expected value = 0 
+The student's avg score is NaN
+Expected value = Not available (can't divide by 0) 
+
+A test score of 97 will now be added
+The student's total score is 97.0
+Expected value = 97 
+The student's number of quizzes is  1
+Expected value = 1 
+The student's avg score is 97.0
+Expected value = 97 
+
+A test score of 91 will now be added
+The student's total score is 188.0
+Expected value = 188 
+The student's number of quizzes is  2
+Expected value = 2 
+The student's avg score is 94.0
+Expected value = 94 

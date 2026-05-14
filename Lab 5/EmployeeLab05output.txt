@@ -1,0 +1,26 @@
+The employee's name is Ian
+Expected value = Ian 
+
+The employee's job title is IT Specialist
+Expected value = IT Specialist 
+
+The employee's salary is 67000.0
+Expected value = 67000
+
+The employee's number of sick days is 10
+Expected value = 10 
+
+The employee's salary after a 15% raise is 77050.0
+expected = 77050.0
+
+The employee's salary after a 15% decrease from $67,000 is 56950.0
+expected = 56950.0
+
+The employee's total sick days after removing 1 is 9
+expected = 9
+
+The employee's total sick days after adding 1 is back to 10
+expected = 10
+
+The employee's new job title is Senior Technician
+expected = Senior Technician
